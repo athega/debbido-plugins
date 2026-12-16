@@ -1,9 +1,10 @@
 {
   "name": "debbido",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check missing hours, report time and manage personal expenses in Debbido. Administrators can also set up projects.",
   "author": { "name": "Athega" },
   "homepage": "https://debbido.com",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://debbido.com/privacy/",
   "license": "UNLICENSED",
   "keywords": ["timesheets", "expenses", "projects", "tidrapportering", "utlägg"],

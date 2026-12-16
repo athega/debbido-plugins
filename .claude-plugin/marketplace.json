@@ -1,0 +1,8 @@
+{
+  "name": "debbido-plugins",
+  "owner": { "name": "Athega" },
+  "description": "Time reporting, expenses and project setup with Debbido.",
+  "plugins": [
+    { "name": "debbido", "source": "./claude" }
+  ]
+}
